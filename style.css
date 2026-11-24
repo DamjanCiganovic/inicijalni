@@ -1089,3 +1089,10 @@ h2 {
         align-items: flex-start;
     }
 }
+.otvoreno {
+    color: green;
+}
+
+.zatvoreno {
+    color: gray;
+}
