@@ -5,7 +5,7 @@ include 'zaglavlje.php';
 ?>
 <link rel="stylesheet" href="style.css">
 <main>
-
+    
 
     <!-- Hero sekcija -->
     <section class="hero-section hero-with-bg">
