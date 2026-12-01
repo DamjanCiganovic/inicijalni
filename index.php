@@ -5,19 +5,7 @@ include 'zaglavlje.php';
 ?>
 <link rel="stylesheet" href="style.css">
 <main>
-<?php $ocjena = 5; ?>
-<blockquote>
-    <p>Brzo su riješili problem s mrežom u uredu.</p>
-    <p><?php
-    for ($i = 1; $i <= 5; $i++) {
-        if ($i <= $ocjena) {
-            echo "★";
-        } else {
-            echo "☆";
-        }
-    }
-    ?> — Marina, računovodstvo</p>
-</blockquote>
+
 
     <!-- Hero sekcija -->
     <section class="hero-section hero-with-bg">
@@ -234,6 +222,19 @@ include 'zaglavlje.php';
 
             </div>
         </section>
+        <?php $ocjena = 5; ?>
+<blockquote>
+    <p>Brzo su riješili problem s mrežom u uredu.</p>
+    <p><?php
+    for ($i = 1; $i <= 5; $i++) {
+        if ($i <= $ocjena) {
+            echo "★";
+        } else {
+            echo "☆";
+        }
+    }
+    ?> — Marina, računovodstvo</p>
+</blockquote>
 
     </div>
 </main>
