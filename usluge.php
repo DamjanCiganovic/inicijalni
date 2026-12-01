@@ -95,6 +95,25 @@ $clanoviEdukacija = round($ukupnoEdukacija * 0.85);
                         </tr>
                     </tbody>
                 </table>
+                <?php
+const CIJENA_PO_RACUNALU = 12;
+const POPUST = 0.10;
+const PRAG_POPUSTA = 20;
+?>
+<table>
+    <tr><th>Broj računala</th><th>Mjesečno</th></tr>
+<?php
+for ($racunala = 5; $racunala <= 50; $racunala += 5) {
+    $iznos = $racunala * CIJENA_PO_RACUNALU;
+    $klasa = "";
+    if ($racunala >= PRAG_POPUSTA) {
+        $iznos = $iznos * (1 - POPUST);
+        $klasa = ' class="popust"';
+    }
+    echo "<tr$klasa><td>$racunala</td><td>" . number_format($iznos, 2, ",", ".") . " €</td></tr>";
+}
+?>
+</table>
                 <p class="table-date">
                     Cijene ažurirane: <?php echo date('d.m.Y.'); ?>
                 </p>
@@ -202,6 +221,7 @@ $clanoviEdukacija = round($ukupnoEdukacija * 0.85);
                 </div>
             </div>
         </section>
+
 
     </main>
 
