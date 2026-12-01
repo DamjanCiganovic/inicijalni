@@ -12,6 +12,7 @@ if ($dan >= 1 && $dan <= 5 && $sat >= 8 && $sat < 16) {
     $poruka = "Otvoreno — radimo do 13:00";
     $klasa = "otvoreno";
 }
+
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -48,5 +49,7 @@ if ($dan >= 1 && $dan <= 5 && $sat >= 8 && $sat < 16) {
 </p>
 
     
+
+
 </body>
 </html>
