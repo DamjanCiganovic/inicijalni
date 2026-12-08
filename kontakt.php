@@ -61,6 +61,30 @@ include 'zaglavlje.php';
                 </div>
             </div>
         </section>
+
+        <div class="form-group">
+    <select id="brojZaposlenika" name="broj_zaposlenika" required>
+        <option value="" disabled selected hidden>Broj zaposlenika</option>
+        <?php
+        for ($i = 10; $i <= 200; $i += 10) {
+            echo "<option value=\"$i\">$i</option>";
+        }
+        ?>
+    </select>
+</div>
+
+<div class="form-group">
+    <select id="godinaOsnutka" name="godina_osnutka" required>
+        <option value="" disabled selected hidden>Godina osnutka vaše tvrtke</option>
+        <?php
+        $tekucaGodina = (int) date("Y");
+
+        for ($godina = $tekucaGodina; $godina >= 1990; $godina--) {
+            echo "<option value=\"$godina\">$godina</option>";
+        }
+        ?>
+    </select>
+</div>
     </main>
 
 
