@@ -236,6 +236,36 @@ include 'zaglavlje.php';
     ?> — Marina, računovodstvo</p>
 </blockquote>
 
+<?php $ocjena = 3; ?>
+<blockquote>
+    <p>Solidno može i bolje.</p>
+    <p><?php
+    for ($i = 1; $i <= 5; $i++) {
+        if ($i <= $ocjena) {
+            echo "★";
+        } else {
+            echo "☆";
+        }
+    }
+    ?> — Božo, mesar</p>
+</blockquote>
+
+<?php $ocjena = 2; ?>
+<blockquote>
+    <p>Djelomično dobro.</p>
+    <p><?php
+    for ($i = 1; $i <= 5; $i++) {
+        if ($i <= $ocjena) {
+            echo "★";
+        } else {
+            echo "☆";
+        }
+    }
+    ?> — Dario, računovodstvo</p>
+</blockquote>
+
+
+
     </div>
 </main>
 
