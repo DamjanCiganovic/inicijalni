@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="hr">
 <!-- TSD-4RT | DC | 22.09.2026. -->
@@ -13,6 +14,16 @@
 </head>
 <body>
 
+<?php
+$izbornik = [
+    "index.php" => "Početna",
+    "o-nama.php" => "O nama",
+    "usluge.php" => "Usluge",
+    "kontakt.php" => "Kontakt",
+    "blog.php" => "Blog"
+];
+?>
+
 <header class="main-header">
     <div class="header-container">
 
@@ -23,11 +34,14 @@
 
         <nav class="main-nav">
             <ul>
-                <li><a href="index.php">Početna</a></li>
-                <li><a href="o-nama.php">O nama</a></li>
-                <li><a href="usluge.php">Usluge</a></li>
-                <li><a href="kontakt.php">Kontakt</a></li>
-                <li><a href="blog.php">Blog</a></li>
+                <?php foreach ($izbornik as $datoteka => $tekst): ?>
+                    <li>
+                        <a href="<?= htmlspecialchars($datoteka, ENT_QUOTES, 'UTF-8') ?>"
+                           class="<?= ($trenutnaStranica ?? '') === $datoteka ? 'active' : '' ?>">
+                            <?= htmlspecialchars($tekst, ENT_QUOTES, 'UTF-8') ?>
+                        </a>
+                    </li>
+                <?php endforeach; ?>
             </ul>
         </nav>
 
