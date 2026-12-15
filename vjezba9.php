@@ -43,5 +43,52 @@ echo "<br>";
 
 echo "<br>";
 echo b(b(3));
+echo "<br>";
+
+
+function ukupnoSPdv($cijena, $stopa = 0.25) {
+    return $cijena * (1 + $stopa);
+}
+echo "<br>";
+echo ukupnoSPdv(100);
+echo "<br>";
+echo "<br>";
+echo ukupnoSPdv(100, 0.13);
+echo "<br><br>";
+
+function trajanje($minute) {
+    $sati = floor($minute / 60);
+    $ostatak = $minute % 60;
+
+    if ($sati == 0) {
+        return $ostatak . " min";
+    }
+
+    return $sati . " h " . $ostatak . " min";
+}
+
+echo trajanje(135);
+echo "<br>";
+
+echo trajanje(45);
+echo "<br>";
+echo "<br>";
+echo "<br>";
+
+$pdv = 0.25;
+
+function sPdv($cijena) {
+    return $cijena * (1 + $pdv); 
+}
+
+$brojac = 5;
+function povecaj($brojac) {
+    $brojac++;
+    return $brojac;
+}
+echo povecaj($brojac);
+echo "<br>";
+echo $brojac;
+echo "<br>";
 
 ?>
