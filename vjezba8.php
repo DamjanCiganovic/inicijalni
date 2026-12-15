@@ -50,10 +50,9 @@ echo "<br>";
 echo "<br>";
 
 $usluge = [
-    ["naziv" => "Procjena rizika", "cijena" => 300],
+    ["naziv" => "Procjena rizika", "cijena" => 450],
     ["naziv" => "Sigurnosna analiza", "cijena" => 1280],
     ["naziv" => "Edukacija zaposlenika", "cijena" => 300],
-    
 ];
 
 $zbroj = 0;
