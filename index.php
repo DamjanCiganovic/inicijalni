@@ -223,46 +223,30 @@ include 'zaglavlje.php';
 
             </div>
         </section>
-        <?php $ocjena = 5; ?>
-<blockquote>
-    <p>Brzo su riješili problem s mrežom u uredu.</p>
-    <p><?php
-    for ($i = 1; $i <= 5; $i++) {
-        if ($i <= $ocjena) {
-            echo "★";
-        } else {
-            echo "☆";
-        }
-    }
-    ?> — Marina, računovodstvo</p>
-</blockquote>
-
-<?php $ocjena = 3; ?>
-<blockquote>
-    <p>Solidno može i bolje.</p>
-    <p><?php
-    for ($i = 1; $i <= 5; $i++) {
-        if ($i <= $ocjena) {
-            echo "★";
-        } else {
-            echo "☆";
-        }
-    }
-    ?> — Božo, mesar</p>
-</blockquote>
-
-<?php $ocjena = 2; ?>
-<blockquote>
-    <p>Djelomično dobro.</p>
-    <p><?php
-    for ($i = 1; $i <= 5; $i++) {
-        if ($i <= $ocjena) {
-            echo "★";
-        } else {
-            echo "☆";
-        }
-    }
-    ?> — Dario, računovodstvo</p>
+        <?php
+$misljenja = [
+    ["ime" => "Ana Horvat", "tvrtka" => "Horvat d.o.o.", "tekst" => "Tekst prvog mišljenja.", "ocjena" => 5],
+    ["ime" => "Ime Prezime", "tvrtka" => "Tvrtka", "tekst" => "Tekst drugog mišljenja.", "ocjena" => 4],
+    ["ime" => "Ime Prezime", "tvrtka" => "Tvrtka", "tekst" => "Tekst trećeg mišljenja.", "ocjena" => 3],
+];
+$zbroj = 0;
+?>
+<section>
+    <h2>Mišljenja klijenata</h2>
+    <?php foreach ($misljenja as $m): ?>
+        <?php $zbroj += $m["ocjena"]; ?>
+        <blockquote>
+            <p>„<?php echo $m["tekst"]; ?>”</p>
+            <p>
+                <?php for ($i = 1; $i <= 5; $i++): ?>
+                    <?php echo ($i <= $m["ocjena"]) ? "★" : "☆"; ?>
+                <?php endfor; ?>
+            </p>
+            <cite><?php echo $m["ime"]; ?>, <?php echo $m["tvrtka"]; ?></cite>
+        </blockquote>
+    <?php endforeach; ?>
+    <p>Prosječna ocjena: <?php echo number_format($zbroj / count($misljenja), 1, ",", "."); ?></p>
+</section>
 </blockquote>
 
 
