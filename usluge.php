@@ -4,6 +4,7 @@ $naslovStranice = "Usluge";
 const PDV = 0.25;
 const CIJENA_PO_RACUNALU = 12;
 const POPUST = 0.10;
+const POPUST_CLANOVI = 0.15;
 const PRAG_POPUSTA = 20;
 
 $usluge = [
@@ -29,17 +30,6 @@ $usluge = [
     ]
 ];
 ?>
-
-<!DOCTYPE html>
-<html lang="hr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Usluge i Cjenik - Aegis Security</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
     <?php include 'zaglavlje.php'; ?>
 
@@ -80,7 +70,7 @@ $usluge = [
                             $cijena = $usluga["cijena"];
                             $pdv = $cijena * PDV;
                             $ukupno = $cijena + $pdv;
-                            $clanovi = round($ukupno * 0.85);
+                            $clanovi = round($ukupno * (1 - POPUST_CLANOVI));
 
                             $zbroj += $ukupno;
                         ?>
