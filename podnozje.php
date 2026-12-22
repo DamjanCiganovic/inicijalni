@@ -2,9 +2,9 @@
 //TSD-4RT | DC | 22.09.2026. 
 $dan = (int) date("N");
 $sat = (int) date("G");
-
 $poruka = "Zatvoreno";
 $klasa = "zatvoreno";
+
 
 if ($dan >= 1 && $dan <= 5 && $sat >= 8 && $sat < 16) {
     $poruka = "Otvoreno — radimo do 16:00";
@@ -16,4 +16,5 @@ if ($dan >= 1 && $dan <= 5 && $sat >= 8 && $sat < 16) {
 
 $godina = 2026;
 ?>
+<p class="<?= $klasa ?>"><?= $poruka ?></p>
 <p>&copy; <?php echo date("Y"); ?> Sva prava pridržana.</p>
