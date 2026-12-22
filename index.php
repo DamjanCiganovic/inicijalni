@@ -1,4 +1,5 @@
 <?php
+$trenutnaStranica = "index.php";
 // TSD-4RT | DC | 20.10.2026
 $naslovStranice = "Početna";
 include 'zaglavlje.php';

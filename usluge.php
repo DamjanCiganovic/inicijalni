@@ -29,6 +29,7 @@ $usluge = [
         "cijena" => 60
     ]
 ];
+$trenutnaStranica = "usluge.php";
 ?>
 
     <?php include 'zaglavlje.php'; ?>

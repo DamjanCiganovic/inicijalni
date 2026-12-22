@@ -11,6 +11,7 @@
 <body>
 
 <?php
+$trenutnaStranica = "o-nama.php";
 // TSD-4RT | DC | 20.10.2026
 $naslovStranice = "Kontakt";
 include 'zaglavlje.php';
