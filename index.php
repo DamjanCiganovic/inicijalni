@@ -247,7 +247,7 @@ $zbroj = 0;
     <?php endforeach; ?>
     <p>Prosječna ocjena: <?php echo number_format($zbroj / count($misljenja), 1, ",", "."); ?></p>
 </section>
-</blockquote>
+
 
 
 
