@@ -75,20 +75,5 @@ echo "<br>";
 echo "<br>";
 echo "<br>";
 
-$pdv = 0.25;
-
-function sPdv($cijena) {
-    return $cijena * (1 + $pdv); 
-}
-
-$brojac = 5;
-function povecaj($brojac) {
-    $brojac++;
-    return $brojac;
-}
-echo povecaj($brojac);
-echo "<br>";
-echo $brojac;
-echo "<br>";
 
 ?>
