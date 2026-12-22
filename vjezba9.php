@@ -1,5 +1,4 @@
 <?php
-
 function kvadrat($broj) {
     return $broj * $broj;
 }
@@ -74,6 +73,17 @@ echo trajanje(45);
 echo "<br>";
 echo "<br>";
 echo "<br>";
+
+
+include "dijelovi/funkcije.php";
+
+echo zvjezdice(4);
+echo "<br>";
+
+var_dump(jeOtvoreno(6, 10));
+echo "<br>";
+
+var_dump(jeOtvoreno(7, 10));
 
 
 ?>
