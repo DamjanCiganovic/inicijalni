@@ -25,6 +25,7 @@ include 'zaglavlje.php';
             <h1>
                 Zaštitite svoje poslovanje od modernih kibernetičkih prijetnji
             </h1>
+            <p><?php echo pozdravPremaSatu((int) date("G")); ?></p>
 
             <p>
                 Nudimo vrhunska rješenja u području penetracijskog

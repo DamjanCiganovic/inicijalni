@@ -34,3 +34,12 @@ function jeOtvoreno($dan, $sat) {
     return false;
     // pon–pet od 8 do 16 i subota od 9 do 13: return true; inače return false
 }
+function pozdravPremaSatu($sat) {
+    if ($sat < 12) {
+        return "Dobro jutro";
+    } elseif ($sat < 18) {
+        return "Dobar dan";
+    }
+    return "Dobra večer";
+}
+?>
